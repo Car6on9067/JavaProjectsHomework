@@ -312,5 +312,13 @@ class Main{
         System.out.println(new Fraction(4, 4));
         System.out.println(fr.sum(fr2).div(fr3).minus(new Fraction(5)));
 
+
+
+        //1.5.8
+        Square s1 = new Square(5,3, 23);
+        LomanayaLine s1l1 = s1.getLomanaya();
+        System.out.println(s1l1);
+
+
     }
 }
