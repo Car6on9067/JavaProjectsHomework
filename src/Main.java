@@ -312,13 +312,25 @@ class Main{
         System.out.println(new Fraction(4, 4));
         System.out.println(fr.sum(fr2).div(fr3).minus(new Fraction(5)));
 
+        //1.5.6
+        Student st6 = new Student("Ваня", 3, 4, 5, 4);
+        System.out.println("средняя оценка: " + st6.getAverageMarks() + " Является отличником: " + st6.getGrade());
 
+        Student st7 = new Student("Petya", 5,5,5,5);
+        System.out.println("средняя оценка: " + st7.getAverageMarks() + " Является отличником: " + st7.getGrade());
+        //1.5.7
+        lL = new LomanayaLine(new Point(1,5), new Point(2,8), new Point(5,3));
+        System.out.println(lL);
 
+        lL.addNewPoints(new Point(5,15), new Point(8,10));
+        System.out.println("Add new point: " + lL);
         //1.5.8
         Square s1 = new Square(5,3, 23);
         LomanayaLine s1l1 = s1.getLomanaya();
         System.out.println(s1l1);
 
-
+        s1l1.points[3].x = 15;
+        s1l1.points[3].y = 25;
+        System.out.println(s1l1);
     }
 }

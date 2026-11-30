@@ -22,17 +22,17 @@ public class Square {
         Point b = new Point();
         Point c = new Point();
         Point d = new Point();
+        LomanayaLine lineSquare = new LomanayaLine(new Point(), new Point(), new Point(), new Point());
 
+        lineSquare.points[0].x = point.x;
+        lineSquare.points[0].y = point.y;
+        lineSquare.points[1].x = point.x + lengthSide;
+        lineSquare.points[1].y = point.y;
+        lineSquare.points[2].x = point.x;
+        lineSquare.points[2].y = point.y - lengthSide;
+        lineSquare.points[3].x = point.x - lengthSide;
+        lineSquare.points[3].y = point.y;
 
-
-        a.x = point.x;
-        a.y = point.y;
-        b.x = point.x + lengthSide;
-        b.y = point.y;
-        c.x = b.x;
-        c.y = b.y - lengthSide;
-        d.x = c.x - lengthSide;
-        d.y = c.y;
-        return new LomanayaLine(a, b, c, d);
+        return lineSquare;
     }
 }
