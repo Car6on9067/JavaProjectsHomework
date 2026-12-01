@@ -332,5 +332,32 @@ class Main{
         s1l1.points[3].x = 15;
         s1l1.points[3].y = 25;
         System.out.println(s1l1);
+
+        System.out.println("------------------Блок 1.6------------------");
+
+        //1.6.1
+
+        //House house4 = new House(0); //IllegalArgumentException: Количество этажей должно быть положительным
+        //House house5 = new House(-1); //IllegalArgumentException: Количество этажей должно быть положительным
+
+        House house6 = new House(10);
+        System.out.println(house6);
+
+        //1.6.2
+        //Name name1 = new Name(""); //IllegalArgumentException: Имя не может быть пустым
+        //Name name2 = new Name(" "); //IllegalArgumentException: Имя не может быть пустым
+        Name name3 = new Name("Иван");
+
+        System.out.println(name3);
+
+        //1.6.3
+        s1 = new Square(5,10, 4);
+        System.out.println("Длина стороны: " + s1.getLengthSide());
+        s1.setLengthSide(18);
+        System.out.println("Длина стороны: " + s1.getLengthSide());
+
+        //1.6.4
+
+
     }
 }

@@ -1,9 +1,13 @@
 public class Square {
     Point point;
-    int lengthSide;
+    private int lengthSide;
 
 
     Square(Point point, int lengthSide){
+        if (lengthSide <= 0){
+            throw new IllegalArgumentException("Сторона не может быть меньше либо равной нулю");
+        }
+
         this.point = point;
         this.lengthSide = lengthSide;
     }
@@ -15,6 +19,17 @@ public class Square {
     public String toString(){
         return "квадрат с точкой в " + point + " со стороной " + lengthSide;
 
+    }
+
+    public void setLengthSide(int side){
+        if (side <= 0){
+            throw new IllegalArgumentException("Сторона не может быть меньше либо равной нулю");
+        }
+        lengthSide = side;
+    }
+
+    public int getLengthSide(){
+        return lengthSide;
     }
 
     public LomanayaLine getLomanaya(){

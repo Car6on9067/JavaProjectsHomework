@@ -1,7 +1,7 @@
 
 public class Name{
     String surname;
-    String name;
+    final String name;
     String patronymic;
 
     Name(String surname, String name){
@@ -13,10 +13,16 @@ public class Name{
     }
 
     Name(String surname, String name, String patronymic){
+
+        if (name.isBlank()){
+            throw new IllegalArgumentException("Имя не может быть пустым");
+        }
+
         this.surname = surname;
         this.name = name;
         this.patronymic = patronymic;
     }
+
 
     public String toString(){
         String result = "";

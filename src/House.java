@@ -1,5 +1,5 @@
 public class House {
-    final int floors;
+    private final int floors;
 
     public House(int floors) {
         if (floors <= 0) {
