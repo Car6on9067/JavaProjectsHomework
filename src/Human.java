@@ -1,7 +1,7 @@
 class Human{
     Name name;
     int height;
-    Human father;
+    private final Human father;
 
     Human(Name name, int height, Human father){
         this.name = name;
@@ -41,7 +41,7 @@ class Human{
         this(name, 0, new Human(father));
     }
 
-    public String getName(){
+    public String getNameString(){
         return name.name;
     }
 
@@ -59,6 +59,14 @@ class Human{
             return  name.patronymic;
         }
         return "";
+    }
+
+    public Human getFather() {
+        return father;
+    }
+
+    public Name getName(){
+        return name;
     }
 
     public String toString(){

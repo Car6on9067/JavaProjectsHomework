@@ -1,12 +1,15 @@
 public class Fraction {   //ДРОБЬ
-    int numerator;
-    int denominator;
+    final int numerator;
+    final int denominator;
 
 
     Fraction(int numerator, int denominator){
-        if (denominator != 0){
+        if (denominator > 0){
             this.numerator = numerator;
             this.denominator = denominator;
+        }
+        else{
+            throw new IllegalArgumentException("Знаменатель должен быть больше нуля");
         }
 
     }

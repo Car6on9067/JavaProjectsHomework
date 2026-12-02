@@ -1,10 +1,10 @@
 public class StraightLine { //(ПРЯМАЯ ЛИНИЯ)
-    Point firstCoord;
-    Point lastCoord;
+    private Point firstCoord;
+    private Point lastCoord;
 
     StraightLine(Point firstCoord, Point lastCoord){
-        this.firstCoord = firstCoord;
-        this.lastCoord = lastCoord;
+        this.firstCoord = new Point(firstCoord.x, firstCoord.y);
+        this.lastCoord = new Point(lastCoord.x, lastCoord.y);
     }
 
     StraightLine(int x1, int y1, int x2, int y2){
@@ -15,8 +15,29 @@ public class StraightLine { //(ПРЯМАЯ ЛИНИЯ)
         this(null, null);
     }
 
+    public void setFirstCoord(Point p){
+        if (p != null){
+            this.firstCoord = new Point(p.x, p.y);
+        }
+        else {
+            throw new IllegalArgumentException("Новая точка не должна быть пустой");
+        }
+    }
+
+    public void setFirstCoord(int x, int y){
+        this.firstCoord.x = x;
+        this.firstCoord.y = y;
+    }
+
+    public Point getFirstCoord(){
+        return new Point(firstCoord.x, firstCoord.y);
+    }
+
+    public Point getLastCoord(){
+        return new Point(lastCoord.x, lastCoord.y);
+    }
     public String toString(){
-        return "Линия от " + firstCoord + ";" + lastCoord;
+        return "Линия от " + firstCoord + ";" + lastCoord ;
     }
 
     public int pointDistance(){

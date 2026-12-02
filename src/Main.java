@@ -2,52 +2,52 @@ class Main{
     public static void main(String[] args){
 
         //1.2.1
-        Point point1 = new Point();
-        Point point2 = new Point();
-
-        point1.x = 1;
-        point1.y = 3;
-        point2.x = 23;
-        point2.y = 8;
-
-        StraightLine straightLine = new StraightLine();
-        straightLine.firstCoord = point1;
-        straightLine.lastCoord = point2;
-
-        Point point3 = new Point();
-        Point point4 = new Point();
-
-        point3.x = 5;
-        point3.y = 10;
-        point4.x = 25;
-        point4.y = 10;
-
-        StraightLine straightLine2 = new StraightLine();
-        straightLine2.firstCoord = point3;
-        straightLine2.lastCoord = point4;
-
-        StraightLine straightLine3 = new StraightLine();
-        straightLine3.firstCoord = straightLine.firstCoord;
-        straightLine3.lastCoord = straightLine2.lastCoord;
-
-        System.out.println("1 линия "+ straightLine);
-        System.out.println("2 линия "+ straightLine2);
-        System.out.println("3 линия "+ straightLine3);
-
-        point1.x = 10;
-        point4.x = 100;
-
-        System.out.println("1 линия "+ straightLine);
-        System.out.println("2 линия "+ straightLine2);
-        System.out.println("3 линия "+ straightLine3);
-
-        Point point5 = new Point();
-        point5.x = 190;
-        point5.y = 191;
-        straightLine.firstCoord = point5;
-
-        System.out.println("1 линия "+ straightLine);
-        System.out.println("3 линия "+ straightLine3);
+//        Point point1 = new Point();
+//        Point point2 = new Point();
+//
+//        point1.x = 1;
+//        point1.y = 3;
+//        point2.x = 23;
+//        point2.y = 8;
+//
+//        StraightLine straightLine = new StraightLine();
+//        //straightLine.firstCoord = point1;
+//        //straightLine.lastCoord = point2;
+//
+//        Point point3 = new Point();
+//        Point point4 = new Point();
+//
+//        point3.x = 5;
+//        point3.y = 10;
+//        point4.x = 25;
+//        point4.y = 10;
+//
+//        StraightLine straightLine2 = new StraightLine();
+//        //straightLine2.firstCoord = point3;
+//        //straightLine2.lastCoord = point4;
+//
+//        StraightLine straightLine3 = new StraightLine();
+//        //straightLine3.firstCoord = straightLine.firstCoord;
+//        //straightLine3.lastCoord = straightLine2.lastCoord;
+//
+//        System.out.println("1 линия "+ straightLine);
+//        System.out.println("2 линия "+ straightLine2);
+//        System.out.println("3 линия "+ straightLine3);
+//
+//        point1.x = 10;
+//        point4.x = 100;
+//
+//        System.out.println("1 линия "+ straightLine);
+//        System.out.println("2 линия "+ straightLine2);
+//        System.out.println("3 линия "+ straightLine3);
+//
+//        Point point5 = new Point();
+//        point5.x = 190;
+//        point5.y = 191;
+//        //straightLine.firstCoord = point5;
+//
+//        System.out.println("1 линия "+ straightLine);
+//        System.out.println("3 линия "+ straightLine3);
 
         //1.2.2
 
@@ -77,25 +77,25 @@ class Main{
         System.out.println(h31);
 
         //1.2.4
-        Department department = new Department();
-        department.name = "IT";
-
-        Employee emp1 = new Employee();
-        emp1.name = "Петров";
-        emp1.department = department;
-
-        Employee emp2 = new Employee();
-        emp2.name = "Козлов";
-        emp2.department = department;
-
-        Employee emp3 = new Employee();
-        emp3.name = "Сидоров";
-        emp3.department = department;
-
-        department.headName = emp2;
-        System.out.println(emp1);
-        System.out.println(emp2);
-        System.out.println(emp3);
+//        Department department = new Department();
+//        department.name = "IT";
+//
+//        Employee emp1 = new Employee();
+//        emp1.name = "Петров";
+//        emp1.department = department;
+//
+//        Employee emp2 = new Employee();
+//        emp2.name = "Козлов";
+//        emp2.department = department;
+//
+//        Employee emp3 = new Employee();
+//        emp3.name = "Сидоров";
+//        emp3.department = department;
+//
+//        department.headName = emp2;
+//        System.out.println(emp1);
+//        System.out.println(emp2);
+//        System.out.println(emp3);
 
         //1.3.1
         Student st1 = new Student();
@@ -196,28 +196,28 @@ class Main{
         System.out.println(city6);
 
         //1.3.4
-        Department department2 = new Department();
-        department.name = "IT";
-
-        Employee emp21 = new Employee();
-        emp21.name = "Petrov";
-        emp21.department = department2;
-
-        Employee emp22 = new Employee();
-        emp22.name = "Kozlov";
-        emp22.department = department2;
-
-        Employee emp23 = new Employee();
-        emp23.name = "Sidorov";
-        emp23.department = department2;
-
-        department.headName = emp22;
-
-        department.empArr = new Employee[]{emp21, emp22, emp23};
-        System.out.println(emp21);
-        System.out.println(emp22);
-        System.out.println(emp23);
-        System.out.println(emp2.department);
+//        Department department2 = new Department();
+//        department.name = "IT";
+//
+//        Employee emp21 = new Employee();
+//        emp21.name = "Petrov";
+//        emp21.department = department2;
+//
+//        Employee emp22 = new Employee();
+//        emp22.name = "Kozlov";
+//        emp22.department = department2;
+//
+//        Employee emp23 = new Employee();
+//        emp23.name = "Sidorov";
+//        emp23.department = department2;
+//
+//        department.headName = emp22;
+//
+//        department.empArr = new Employee[]{emp21, emp22, emp23};
+//        System.out.println(emp21);
+//        System.out.println(emp22);
+//        System.out.println(emp23);
+//        System.out.println(emp2.department);
 
         //1.4.1
         Point pnt = new Point(3, 5);
@@ -227,10 +227,10 @@ class Main{
         //1.4.2
         StraightLine sL = new StraightLine(new Point(1, 3), new Point(23, 8));
         StraightLine sL2 = new StraightLine(new Point(5, 10), new Point(25, 10));
-        StraightLine sL3 = new StraightLine(sL.firstCoord, sL2.lastCoord);
+        //StraightLine sL3 = new StraightLine(sL.firstCoord, sL2.lastCoord);
         System.out.println(sL);
         System.out.println(sL2);
-        System.out.println(sL3);
+        //System.out.println(sL3);
 
         //1.4.3
         LomanayaLine lL = new LomanayaLine(pnt, pnt2, pnt3);
@@ -266,11 +266,11 @@ class Main{
         System.out.println(h24);
 
         //1.4.7
-        Student st4 = new Student("Вася", 3, 4, 5);
-        Student st5 = new Student("Максим");
+        //Student st4 = new Student("Вася", 3, 4, 5);
+       //Student st5 = new Student("Максим");
 
-        System.out.println(st4);
-        System.out.println(st5);
+        //System.out.println(st4);
+        //System.out.println(st5);
 
         //1.4.8
         City city12 = new City("A", path1, path2, path3);
@@ -357,7 +357,79 @@ class Main{
         System.out.println("Длина стороны: " + s1.getLengthSide());
 
         //1.6.4
+        fr = new Fraction(1,3);
+        //fr.numerator = 2; //ошибка
+        //fr2 = new Fraction(1, -3); //IllegalArgumentException: Знаменатель должен быть больше нуля
+        System.out.println(fr);
 
+        //1.6.5
+        Pistol pistol2 = new Pistol(7);
+        pistol2.reload(3);
 
+        for (int i = 0; i < 5; i++){
+            pistol2.TakeShot();
+        }
+
+        pistol2.reload(8);
+        pistol2.TakeShot();
+        pistol2.TakeShot();
+        pistol2.unload();
+        pistol2.TakeShot();
+
+        //1.6.6
+        Point testPoint = new Point(1, 2);
+        Point testPoint2 = new Point(1, 2);
+
+        StraightLine strLine = new StraightLine(testPoint, testPoint2);
+        StraightLine strLine2 = new StraightLine(testPoint, testPoint2);
+
+        System.out.println(strLine);
+        System.out.println(strLine2);
+
+        testPoint.x = 5;
+        testPoint2.x = 6;
+
+        System.out.println(strLine);
+        strLine.setFirstCoord(100,90);
+        System.out.println(strLine2);
+        System.out.println(strLine);
+        System.out.println(strLine.getFirstCoord());
+
+        //1.6.7
+        System.out.println(h2.getName());
+        System.out.println(h2.getFather());
+
+        //1.6.8
+        Student student = new Student("Vasya",4,5); //IllegalArgumentException: Оценка должна быть от 2 до 5
+        System.out.println(student.getMarks());
+        //Student student2 = new Student("Ivan",1,6);
+
+        //1.6.9
+        City moscow = new City("Moscow");
+        City saratov = new City("Saratov");
+        City samara = new City("Samara");
+
+        moscow.addPath(100, saratov);
+        moscow.addPath(200, samara);
+        System.out.println(moscow);
+
+        moscow.addPath(150, saratov);
+        System.out.println(moscow);
+
+        moscow.removePath(saratov);
+        System.out.println(moscow);
+
+        //1.6.10
+        Employee ivan = new Employee();
+        ivan.name = "Иван";
+
+        Employee petr = new Employee();
+        petr.name = "Пётр";
+
+        Department department = new Department("IT", ivan, petr);
+
+        System.out.println(department);
+        System.out.println(ivan);
+        System.out.println(petr);
     }
 }

@@ -5,16 +5,27 @@ public class Student {
     int[] marks;
 
     public Student(String name, int... marks) {
+        for (int n : marks){
+            if(n < 2 || n > 5) {
+                throw new IllegalArgumentException("Оценка должна быть от 2 до 5");
+            }
+        }
+
         this.name = name;
-        this.marks = marks;
-    }
+        this.marks = Arrays.copyOf(marks, marks.length);
+        }
+
+
+
+
+
 
     public Student(){
-        this("Без имени", new int[]{0});
+        this("Без имени", new int[0]);
     }
 
     public Student(String name){
-        this(name, new int[]{0});
+        this(name, new int[0]);
     }
 
     public double getAverageMarks() {
@@ -35,6 +46,10 @@ public class Student {
             }
         }
         return grade;
+    }
+
+    public String getMarks(){
+        return "Оценки студента: " + Arrays.toString(marks);
     }
 
     public String toString() {
