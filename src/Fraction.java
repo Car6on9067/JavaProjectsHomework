@@ -1,6 +1,6 @@
-public class Fraction {   //ДРОБЬ
-    final int numerator;
-    final int denominator;
+public final class Fraction {   //ДРОБЬ
+    private final int numerator;
+    private final int denominator;
 
 
     Fraction(int numerator, int denominator){

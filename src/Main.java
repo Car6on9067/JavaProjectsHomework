@@ -431,5 +431,34 @@ class Main{
         System.out.println(department);
         System.out.println(ivan);
         System.out.println(petr);
+
+        System.out.println("------------------Блок 2.1------------------");
+        //2.1.1
+        //выполнено
+
+        //2.1.2
+        ClosedLomanayaLine cll = new ClosedLomanayaLine(new Point(1,2), new Point(2,5), new Point(6, 7));
+        System.out.println(cll);
+        System.out.println(cll.getLength());
+
+        //2.1.3
+        TwoWayCity moscow2 = new TwoWayCity("Москва");
+        TwoWayCity kazan = new TwoWayCity("Казань");
+        City samara2 = new City("Самара");
+
+        moscow2.addPath(100, kazan);
+
+        System.out.println(moscow2);
+        System.out.println(kazan);
+
+        moscow2.addPath(200, kazan);
+
+        System.out.println(moscow2);
+        System.out.println(kazan);
+
+        moscow2.addPath(300, samara2);
+
+        System.out.println(moscow2);
+        System.out.println(samara2);
     }
 }

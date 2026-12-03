@@ -6,7 +6,7 @@ public class City {
 
     City(String name, Path...pathes){
         this.name = name;
-        this.pathes = pathes;
+        this.pathes = Arrays.copyOf(pathes, pathes.length);
     }
     City(String name){
         this(name, new Path[0]);
